@@ -334,8 +334,8 @@
      }
 
      .card {
-         width: 90%;
-         margin: 0 5%;
+         width: 95%;
+         margin: 0 2.5%;
      }
 
      .my-container {
@@ -348,7 +348,7 @@
      }
 
      .play-btn {
-         width: 250px;
+         width: 180px;
          height: 45px;
          background-color: #ffd42a;
          border-radius: 10px;
