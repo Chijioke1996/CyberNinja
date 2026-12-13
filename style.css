@@ -142,13 +142,6 @@
  }
 
 
- #listen {
-     width: 100%;
-     min-height: 300px;
-     background-color: #080b1b;
-     display: flex;
- }
-
  .intro-image2 {
      width: 50%;
      height: 500px;
@@ -220,12 +213,13 @@
  }
 
  .play-btn {
-     width: 150px;
-     height: 35px;
+     width: 250px;
+     height: 45px;
      background-color: #ffd42a;
      border-radius: 10px;
      margin-top: 10px;
      cursor: pointer;
+     font-weight: bold;
 
  }
 
@@ -334,14 +328,36 @@
          font-size: 20px;
      }
 
-     /* .card-grid {
-         gap: 3px;
-         margin: 6px;
-     } */
+     .card-grid {
+         display: flex;
+         flex-direction: column-reverse;
+     }
 
-    .card-grid {
-        display: flex;
-        flex-direction: column-reverse;
-    }
+     .card {
+         width: 90%;
+         margin: 0 5%;
+     }
+
+     .my-container {
+         width: 100%;
+         display: flex;
+     }
+
+     .card>.title {
+         text-align: center;
+     }
+
+     .play-btn {
+         width: 250px;
+         height: 45px;
+         background-color: #ffd42a;
+         border-radius: 10px;
+         margin-top: 10px;
+         cursor: pointer;
+         font-weight: bold;
+
+     }
+
+
 
  }
