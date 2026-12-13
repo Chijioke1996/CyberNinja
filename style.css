@@ -310,12 +310,14 @@
      h1 {
          padding: 10px;
          position: absolute;
-         margin-bottom: 100px;
+         margin-bottom: 150px;
+         font-family: var(--font-heading);
      }
 
      .para1 {
          padding: 20px;
          margin-top: 200px;
+         font-size: 18px;
 
      }
 
