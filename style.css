@@ -223,6 +223,52 @@
 
  }
 
+ #explore {
+    width: 100%;
+    min-height: 500px;
+    background-color: black;
+    position: absolute;
+    margin-top: 570px;
+    display: flex;
+ }
+
+ .vid-container {
+    width: 500px;
+    height: 500px;
+ }
+
+ video {
+    height: 100%;
+    width: 100%;
+    margin-top: 0px;
+ }
+
+ .explore-text {
+    width: 500px;
+    height: 500px;
+    margin-top: 130px;
+    margin-left: 200px;
+    
+ }
+
+ .explore-caption {
+    color: white;
+    font-size: 60px;
+ }
+
+ .listen-btn {
+        width: 210px;
+        height: 45px;
+        border: none;
+        outline: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background-color: blue;
+        color: white;
+        margin-top: 20px;
+        font-size: 18px;
+     }
+
 
 
 
@@ -360,6 +406,44 @@
 
      }
 
+     #explore {
+        margin-top: 1700px;
+        position: absolute;
+        height: 500px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column-reverse;
+     }
 
+     .vid-container {
+        width: 100%;
+        height: 500px;
+        margin-top: -170px;
+     }
+
+     .explore-text {
+        margin: 0;
+        width: 100%;
+        height: fit-content;
+        padding: 60px;
+     }
+
+     .explore-caption {
+        font-size: 18px;
+     }
+
+     .listen-btn {
+        width: 210px;
+        height: 45px;
+        border: none;
+        outline: none;
+        border-radius: 8px;
+        cursor: pointer;
+        background-color: blue;
+        color: white;
+     }
+
+    
 
  }
